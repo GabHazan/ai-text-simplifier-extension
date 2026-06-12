@@ -1,0 +1,54 @@
+#ai-simplify-btn {
+  position: absolute;
+  z-index: 999999;
+  padding: 10px 14px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#ai-result-box {
+  position: absolute;
+  width: 340px;
+  z-index: 999999;
+  background: white;
+  color: black;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+}
+
+#ai-header {
+  cursor: move;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#ai-mode-select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+#ai-output {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+#ai-copy-btn {
+  width: 100%;
+  padding: 8px;
+  cursor: pointer;
+}
+
+#ai-result-box select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
